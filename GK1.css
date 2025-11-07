@@ -1,0 +1,59 @@
+img{
+    border-radius: 150px;
+}
+.email{
+    display: inline-block;
+    vertical-align: middle;
+}
+.penalty{
+    display: flex;
+    margin: auto;
+    width: 100%;
+}
+.pessi{
+    margin: auto;
+    padding : 6px;
+    width: 50%;
+    background-color: aqua;
+    height: 850px;
+}
+.pessi2{
+    margin: auto;
+    padding : 6px;
+    width: 50%;
+    background-color:antiquewhite;
+    height: 850px;
+}
+.hop{
+    background-color:antiquewhite;
+}
+.hop1{
+    display: inline-block;
+    vertical-align: middle;
+    width: 20%;
+}
+.hop2{
+    display: inline-block;
+    vertical-align: middle;
+    width: 50%;
+}
+.hop3{
+    display: inline-block;
+    vertical-align: middle;
+    width: 20%;
+}
+h2{
+    color: blue;
+}
+h3{
+    color: brown;
+}
+h1{
+    color:blueviolet;
+}
+p{
+    color: cadetblue;
+}
+li{
+    color: burlywood;
+}
